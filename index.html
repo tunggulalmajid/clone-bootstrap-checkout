@@ -1,0 +1,225 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clone Bootstrap</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="./assets/bootstrap.png" />
+  </head>
+  <body>
+    <!-- head start -->
+    <head>
+      <div class="head-container">
+        <img src="./assets/bootstrap.png" alt="" />
+        <h2>Checkout form</h2>
+        <p>
+          Below is an example form built entirely with Bootstrap's form
+          controls. Each required form group has a validation state that can be
+          triggered by attemping to submit the form without completing it.
+        </p>
+      </div>
+    </head>
+    <!-- head end -->
+
+    <!-- main section start -->
+    <main class="main-container">
+      <div class="billing-addres-container">
+        <form action="" id="form-billing-address">
+          <h3 class="title-billing">Billing address</h3>
+          <div class="name-container">
+            <div class="first-name">
+              <label for="first-name-input">First name</label>
+              <input type="text" id="first-name-input" />
+            </div>
+            <div class="last-name">
+              <label for="last-name-input">Last name</label>
+              <input type="text" id="last-name-input" />
+            </div>
+          </div>
+
+          <div class="username-container">
+            <label for="username">Username</label>
+            <div class="username-input">
+              <p>@</p>
+              <input type="text" id="username" />
+            </div>
+          </div>
+
+          <div class="email-container">
+            <label for="email">Email <span>(optional)</span></label>
+            <input type="email" placeholder="you@example.com" id="email" />
+          </div>
+
+          <div class="address-container">
+            <label for="address1">Address</label>
+            <input type="text" id="address1" placeholder="1234 Main St" />
+          </div>
+
+          <div class="address-2-container">
+            <label for="address2">address 2 <span>(optional)</span></label>
+            <input type="text" id="address2" placeholder="Apartment or suite" />
+          </div>
+
+          <div class="country-state-container">
+            <div class="country-input">
+              <label for="country">Country</label>
+              <select name="country" id="country">
+                <option value="">Choose...</option>
+                <option value="Indonesia">Indonesia</option>
+                <option value="Indonesia">Amerika</option>
+                <option value="Indonesia">Jepang</option>
+              </select>
+            </div>
+
+            <div class="state-input">
+              <label for="state">State</label>
+              <select name="state" id="state">
+                <option value="">Choose...</option>
+                <option value="Jakarta">Jakarta</option>
+                <option value="Jakarta">Jogja</option>
+                <option value="Jakarta">Banyuwangi</option>
+              </select>
+            </div>
+
+            <div class="zip-input">
+              <label for="zip">Zip</label>
+              <input type="text" id="zip"/>
+            </div>
+          </div>
+          <span class="garis"></span>
+          <div class="mid-checkbox">
+            <div class="cb">
+              <input type="checkbox" id="checkbox-1" />
+              <label for="checkbox-1"
+                >Shipping address is the same as my billing address</label
+              >
+            </div>
+
+            <div class="cb">
+              <input type="checkbox" id="checkbox-2" />
+              <label for="checkbox-2"
+                >Save this information for next time</label
+              >
+            </div>
+          </div>
+          <span class="garis"></span>
+
+          <h3>Payment</h3>
+          <div class="radiobtn-container">
+            <div class="radiobtn">
+              <input
+                type="radio"
+                id="credit-card"
+                name="payment"
+                value="credit card"
+              />
+              <label for="credit-card">Credit Card</label>
+            </div>
+            <div class="radiobtn">
+              <input
+                type="radio"
+                id="debit-card"
+                name="payment"
+                value="debit card"
+              />
+              <label for="debit-card">Debit Card</label>
+            </div>
+            <div class="radiobtn">
+              <input type="radio" id="PayPal" name="payment" value="PayPal" />
+              <label for="PayPal">PayPal</label>
+            </div>
+          </div>
+
+          <div class="data-card-container">
+            <div class="name-on-card">
+              <label for="name-card-input">Name on card</label>
+              <input type="text" id="name-card-input" />
+              <p>Full name as displayed on card</p>
+            </div>
+            <div class="credit-number">
+              <label for="credit-number-input">Credit card number</label>
+              <input type="text" id="credit-number-input" />
+            </div>
+          </div>
+
+          <div class="expiration-cvv-container">
+            <div class="expiration-container">
+              <label for="expiration-input">Expiration</label>
+              <input type="text" id="expiration-input" />
+            </div>
+            <div class="cvv-container">
+              <label for="cvv-input">CVV</label>
+              <input type="text" id="cvv-input" />
+            </div>
+          </div>
+
+          <span class="garis"></span>
+
+          <button class="btn-submit" type="submit">Continue to checkout</button>
+        </form>
+      </div>
+
+      <div class="your-cart">
+        <div class="title-cart">
+          <h3 class="text-title">Your cart</h3>
+          <h3 class="angka-title">3</h3>
+        </div>
+
+        <div class="cart-container">
+          <div class="cart-content">
+            <div class="cart-text">
+              <h4>Product name</h4>
+              <p>Brief description</p>
+            </div>
+            <p>$12</p>
+          </div>
+          <div class="cart-content">
+            <div class="cart-text">
+              <h4>Second Product</h4>
+              <p>Brief description</p>
+            </div>
+            <p>$8</p>
+          </div>
+          <div class="cart-content">
+            <div class="cart-text">
+              <h4>Third item</h4>
+              <p>Brief description</p>
+            </div>
+            <p>$5</p>
+          </div>
+          <div class="cart-content hijau">
+            <div class="cart-text">
+              <h4>Promo code</h4>
+              <p>EXAMPLECODE</p>
+            </div>
+            <p>-$5</p>
+          </div>
+          <div class="cart-content">
+            <div class="cart-text">
+              <h4>TOTAL (USD)</h4>
+            </div>
+            <p class="p-bold">$20</p>
+          </div>
+        </div>
+        <div class="promo-code-container">
+          <div class="promo-code">
+            <form action="" id="redeem-form">
+              <input type="text" id="redeem-code" />
+              <button for="redeem-code">Redeem</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- main section end -->
+
+    <footer>
+      <p>&copy; 2017-2025 Company Name</p>
+      <div class="list-footer">
+        <a href="">Privacy</a>
+        <a href="">Terms</a>
+        <a href="">Support</a>
+      </div>
+    </footer>
+  </body>
+</html>

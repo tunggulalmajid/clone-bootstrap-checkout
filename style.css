@@ -1,0 +1,313 @@
+@import url("https://fonts.cdnfonts.com/css/poppins");
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  padding-bottom: 40px;
+  background-color: rgba(248, 249, 250, 1);
+}
+
+input {
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 5px;
+  height: 30px;
+  padding: 10px;
+}
+select {
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 2px;
+  height: 30px;
+}
+
+/* head */
+.head-container {
+  text-align: center;
+  max-width: 800px;
+  margin: 50px auto;
+}
+
+.head-container img {
+  margin-bottom: 10px;
+}
+.head-container h2 {
+  margin-bottom: 5px;
+}
+/* head end */
+
+/* billing and cart start */
+
+.main-container {
+  display: flex;
+  margin: 0px auto;
+  justify-content: center;
+  max-width: 80%;
+  gap: 40px;
+}
+.billing-addres-container form {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* billing start */
+.title-billing {
+  margin-bottom: 20px;
+}
+v .name-container input {
+  width: 220px;
+}
+
+.first-name,
+.last-name,
+.email-container,
+.address-container,
+.address-2-container,
+.country-input,
+.state-input,
+.zip-input,
+.name-on-card,
+.credit-number,
+.expiration-container,
+.cvv-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.username-input {
+  display: flex;
+  align-items: center;
+}
+
+.username-input p {
+  background-color: rgba(248, 249, 250, 1);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+  font-size: 12px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  padding: 5px;
+}
+
+.username-input input {
+  width: 480px;
+}
+
+.email-container span {
+  color: rgba(122, 125, 128, 1);
+}
+
+.country-state-container {
+  display: flex;
+  gap: 10px;
+}
+.address-2-container span {
+  color: rgba(122, 125, 128, 1);
+}
+
+#country {
+  width: 175px;
+}
+
+#state {
+  width: 150px;
+}
+#zip {
+  width: 100px;
+}
+.garis {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(128, 128, 128, 0.334);
+}
+
+.cb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.radiobtn-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.radiobtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.data-card-container {
+  display: flex;
+  gap: 15px;
+}
+
+.data-card-container p {
+  color: rgba(122, 125, 128, 1);
+  font-size: 10px;
+}
+#name-card-input {
+  width: 220px;
+}
+
+#credit-number-input {
+  width: 220px;
+}
+
+.expiration-cvv-container {
+  display: flex;
+  gap: 10px;
+}
+
+#expiration-input {
+  width: 110px;
+}
+#cvv-input {
+  width: 110px;
+}
+
+.btn-submit {
+  border: none;
+  background-color: rgba(46, 110, 253, 1);
+  color: white;
+  width: 100%;
+  height: 40px;
+  border-radius: 5px;
+}
+
+.btn-submit:hover {
+  cursor: pointer;
+  transform: scale(1.01);
+  opacity: 90%;
+}
+
+/* billing  end */
+
+/* cart start */
+.your-cart {
+  width: 250px;
+}
+.your-cart .title-cart {
+  display: flex;
+  justify-content: space-between;
+  color: rgba(46, 110, 253, 1);
+  margin-bottom: 15px;
+}
+
+.your-cart .text-title {
+  font-weight: 600;
+}
+
+.angka-title {
+  text-align: center;
+  background-color: rgba(46, 110, 253, 1);
+  color: white;
+  border-radius: 20px;
+  width: 30px;
+  height: 30px;
+}
+
+.cart-container {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+.cart-content {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.cart-text h4 {
+  font-weight: 500;
+}
+.cart-text p {
+  font-weight: 300;
+}
+.p-bold {
+  font-weight: bold;
+}
+.promo-code-container {
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 5px;
+  padding: 5px;
+}
+.promo-code {
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 5px;
+}
+#redeem-form {
+  display: flex;
+  align-items: center;
+}
+.promo-code input {
+  width: 170px;
+  border: none;
+}
+
+.promo-code button {
+  border: none;
+  color: white;
+  width: 100%;
+  padding: 5px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background-color: rgba(108, 117, 125, 1);
+}
+
+.promo-code button:hover {
+  opacity: 70%;
+  cursor: pointer;
+}
+
+.hijau {
+  color: rgba(41, 135, 83, 1);
+  font-weight: bold;
+  background-color: rgba(248, 249, 250, 1);
+}
+/* cart end */
+
+/* billing and cart end */
+
+/* footer */
+footer {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.list-footer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  color: rgba(46, 110, 253, 1);
+}
+
+/* responsive */
+@media screen and (max-width: 400px) {
+  .main-container {
+    flex-direction: column;
+  }
+  .billing-addres-container {
+    max-width: 300px;
+    flex-wrap: wrap;
+  }
+  .head-container {
+    max-width: 300px;
+  }
+  .name-container {
+    flex-direction: column;
+  }
+
+  .country-state-container {
+    flex-direction: column;
+  }
+  .data-card-container {
+    flex-direction: column;
+  }
+}
